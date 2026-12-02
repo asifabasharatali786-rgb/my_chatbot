@@ -1,0 +1,67 @@
+AI Chatbot with Product Search
+
+Project Description
+
+This is an AI-powered chatbot that can answer general questions and provide product information from a CSV file.
+
+Features
+
+AI chatbot using Groq API.
+
+Gemini API support.
+
+General question answering.
+
+Product search from product.csv.
+
+Product price and description lookup.
+
+Easy-to-use interface.
+
+Technologies Used
+
+Python
+
+Streamlit
+
+Pandas
+
+Groq API
+
+Gemini API
+
+Project Files
+
+app.py
+
+data/product.csv
+
+requirements.txt
+
+.env
+
+Installation
+
+Download and extract the project ZIP file.
+
+Open the project folder.
+
+Install the required packages:
+
+pip install -r requirements.txt 
+
+Add your API keys in the .env file.
+
+Run the chatbot:
+
+python -m streamlit run app.py 
+
+Open the local URL shown in the terminal.
+
+Note
+
+Keep your API keys private. Never share your .env file publicly.
+
+Developed By
+
+AI Chatbot Project
